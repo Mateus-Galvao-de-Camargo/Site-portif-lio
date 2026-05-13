@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-feature-settings: 'cv11', 'ss01', 'ss03';
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(91, 123, 255, 0.18), transparent 60%),
+    radial-gradient(900px 500px at 110% 10%, rgba(168, 85, 247, 0.14), transparent 60%),
+    #0a0b10;
+  background-attachment: fixed;
+}
+
+/* Esconde scrollbar horizontal indesejada durante transições */
+body {
+  overflow-x: hidden;
+}
+
+/* Smooth focus rings */
+*:focus-visible {
+  outline: 2px solid #7c9cff;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Will-change apenas no carrossel ativo (performance hint) */
+.carousel-slide {
+  will-change: transform, opacity;
+}
