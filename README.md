@@ -1,6 +1,6 @@
 # Portfólio · Mateus Galvão de Camargo
 
-Site de portfólio, construído como SPA estática para deploy gratuito no Vercel (sem cold-start). Mostra três projetos em carrossel com auto-rotate de 45 segundos.
+Site de portfólio, construído como SPA estática para deploy gratuito no Vercel. Apresenta três dos meus projetos em carrossel com auto-rotate de 45 segundos.
 
 ## Stack
 

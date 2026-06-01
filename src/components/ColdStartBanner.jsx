@@ -14,7 +14,7 @@ export default function ColdStartBanner() {
           dois dos projetos abaixo (Study Root e Cielo Sandbox) estão em servidores gratuitos que
           “hibernam” quando ficam um tempo sem ninguém usando. Por isso, ao clicar pela primeira
           vez, eles podem demorar entre <strong className="font-semibold">30 e 60 segundos</strong>{' '}
-          para abrir — é só o servidor “acordando”. Depois disso a navegação fica normal.
+          para abrir mas é só o servidor “acordando”. Depois disso a navegação fica normal.
         </p>
       </div>
     </div>
